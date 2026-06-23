@@ -1,0 +1,310 @@
+/* Page Header Banner */
+.page-header-section {
+  background: linear-gradient(135deg, var(--primary) 0%, #063057 100%);
+  color: var(--white);
+  padding: 5rem 0;
+  text-align: center;
+}
+
+.header-container h1 {
+  color: var(--white);
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.header-container p {
+  color: #93c5fd;
+  font-size: 1.15rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.light-subtitle {
+  color: var(--secondary) !important;
+}
+
+/* Service Tab Controls */
+.services-tabs-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 3.5rem;
+  margin-top: -1.5rem; /* pull up slightly */
+}
+
+.services-tabs {
+  display: flex;
+  gap: 0.5rem;
+  background-color: var(--light);
+  padding: 0.5rem;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  width: 100%;
+  max-width: 900px;
+  overflow-x: auto;
+}
+
+.tab-btn {
+  flex: 1;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 1rem 0.5rem;
+  border: none;
+  background: none;
+  color: var(--text-muted);
+  font-family: var(--font-headings);
+  font-weight: 600;
+  font-size: 0.9rem;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: var(--transition);
+  min-width: 160px;
+}
+
+.tab-btn i {
+  font-size: 1.5rem;
+}
+
+.tab-btn:hover {
+  color: var(--primary);
+  background-color: rgba(10, 79, 143, 0.04);
+}
+
+.tab-btn.active {
+  background-color: var(--primary);
+  color: var(--white);
+  box-shadow: var(--shadow-md);
+}
+
+/* Active Service Body */
+.active-service-wrapper {
+  background-color: var(--white);
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  padding: 3.5rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.active-service-grid {
+  gap: 3.5rem;
+}
+
+.service-meta {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.service-icon-large {
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  background-color: rgba(0, 168, 204, 0.1);
+  color: var(--secondary);
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.service-details-left h2 {
+  font-size: 2rem;
+  color: var(--dark);
+}
+
+.service-lead-desc {
+  font-size: 1.15rem;
+  color: var(--text-main);
+  line-height: 1.6;
+  margin-bottom: 2.5rem;
+}
+
+.service-includes-box h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1.25rem;
+  color: var(--primary);
+}
+
+.includes-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.includes-list li {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  font-size: 0.925rem;
+}
+
+.includes-list li i {
+  color: var(--secondary);
+  margin-top: 0.25rem;
+  font-size: 0.95rem;
+}
+
+/* Benefits Sidebar */
+.benefits-sidebar {
+  background-color: var(--light-blue);
+  border: 1px solid rgba(10, 79, 143, 0.08);
+  padding: 2.5rem 2rem;
+  border-radius: 16px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.benefits-sidebar h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+  color: var(--primary);
+}
+
+.benefits-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-grow: 1;
+}
+
+.benefits-list li {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  font-weight: 500;
+  color: var(--dark);
+}
+
+.benefits-list li i {
+  font-size: 1.2rem;
+  color: var(--accent);
+}
+
+.sidebar-cta-box {
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.sidebar-cta-box h4 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.sidebar-cta-box p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 1.25rem;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+/* Integration Section */
+.integration-steps {
+  margin-top: 1rem;
+}
+
+.integration-card {
+  background-color: var(--white);
+  padding: 2.5rem;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  overflow: hidden;
+}
+
+.integration-card .card-num {
+  position: absolute;
+  top: -10px;
+  right: -5px;
+  font-size: 5rem;
+  font-weight: 900;
+  color: rgba(0, 168, 204, 0.05);
+  font-family: var(--font-headings);
+  line-height: 1;
+}
+
+.integration-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  color: var(--primary);
+}
+
+.integration-card p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* HIPAA Banner Styles */
+.hipaa-banner {
+  background-color: #071221;
+  color: var(--white);
+  padding: 3rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.hipaa-flex {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.hipaa-icon {
+  width: 60px;
+  height: 60px;
+  background-color: rgba(32, 201, 151, 0.1);
+  border: 1px solid rgba(32, 201, 151, 0.2);
+  color: var(--accent);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  flex-shrink: 0;
+}
+
+.hipaa-text h3 {
+  color: var(--white);
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.hipaa-text p {
+  color: #94a3b8;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Responsive Services */
+@media (max-width: 992px) {
+  .active-service-wrapper {
+    padding: 2rem;
+  }
+  .active-service-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .includes-list {
+    grid-template-columns: 1fr;
+  }
+  .hipaa-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+}

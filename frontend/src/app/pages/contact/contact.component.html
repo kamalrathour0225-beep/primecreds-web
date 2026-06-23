@@ -1,0 +1,195 @@
+<!-- Page Header -->
+<section class="page-header-section">
+  <div class="container header-container">
+    <span class="section-subtitle light-subtitle">Get In Touch</span>
+    <h1>Let's Grow Your Practice Together</h1>
+    <p>Whether you need credentialing, medical billing, prior authorization, or patient collection support, we're here to help.</p>
+  </div>
+</section>
+
+<!-- Contact Form Section -->
+<section class="section">
+  <div class="container grid grid-2 contact-grid">
+    
+    <!-- Left Column: Contact Information -->
+    <div class="contact-info-column">
+      <h2>Partner with PrimeCreds</h2>
+      <p class="lead-desc">Speak to our RCM and provider enrollment experts. We analyze your practice workflows and provide a tailored plan to reduce admin work and raise clean claim rates.</p>
+
+      <ul class="contact-details-list">
+        <li>
+          <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+          <div>
+            <h3>Phone Support</h3>
+            <p><a href="tel:+18005550199" class="highlight-link">+1 (800) 555-0199</a></p>
+            <span>Toll-Free Nationwide</span>
+          </div>
+        </li>
+        
+        <li>
+          <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div>
+            <h3>Email Inquiry</h3>
+            <p><a href="mailto:info@primecreds.com" class="highlight-link">info&#64;primecreds.com</a></p>
+            <span>Response within 1 business day</span>
+          </div>
+        </li>
+
+        <li>
+          <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+          <div>
+            <h3>Business Hours</h3>
+            <p>Monday – Friday</p>
+            <span>9:00 AM – 6:00 PM EST</span>
+          </div>
+        </li>
+      </ul>
+
+      <!-- HIPAA Certificate Card -->
+      <div class="security-card">
+        <i class="fa-solid fa-user-shield security-card-icon"></i>
+        <div>
+          <h4>HIPAA Secure Submissions</h4>
+          <p>This contact portal complies with HIPAA privacy regulations. All message details are encrypted during transmission.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: Interactive Contact Form -->
+    <div class="contact-form-column">
+      <div class="form-wrapper">
+        <h3>Request a Free Consultation</h3>
+        <p>Fill in the form below and an administrative specialist will contact you shortly.</p>
+
+        <!-- Feedback Messages -->
+        <div *ngIf="submitSuccess" class="alert alert-success animate-fade-in">
+          <i class="fa-solid fa-circle-check"></i>
+          <span>{{ feedbackMessage }}</span>
+        </div>
+
+        <div *ngIf="submitError" class="alert alert-danger animate-fade-in">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+          <span>{{ feedbackMessage }}</span>
+        </div>
+
+        <!-- Form fields -->
+        <form #contactForm="ngForm" (ngSubmit)="onSubmit(contactForm)" novalidate>
+          
+          <div class="form-group-row grid grid-2">
+            <!-- Full Name -->
+            <div class="form-group">
+              <label for="fullName">Full Name <span class="required">*</span></label>
+              <input 
+                type="text" 
+                id="fullName" 
+                name="fullName" 
+                [(ngModel)]="formData.fullName" 
+                #fullName="ngModel" 
+                required 
+                placeholder="John Doe" 
+                [class.invalid]="fullName.invalid && (fullName.dirty || contactForm.submitted)">
+              <div *ngIf="fullName.invalid && (fullName.dirty || contactForm.submitted)" class="error-msg">
+                Full name is required.
+              </div>
+            </div>
+
+            <!-- Practice Name -->
+            <div class="form-group">
+              <label for="practiceName">Practice Name</label>
+              <input 
+                type="text" 
+                id="practiceName" 
+                name="practiceName" 
+                [(ngModel)]="formData.practiceName" 
+                placeholder="Care Clinic LLC">
+            </div>
+          </div>
+
+          <div class="form-group-row grid grid-2">
+            <!-- Email -->
+            <div class="form-group">
+              <label for="email">Email Address <span class="required">*</span></label>
+              <input 
+                type="email" 
+                id="email" 
+                name="email" 
+                [(ngModel)]="formData.email" 
+                #email="ngModel" 
+                required 
+                pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+                placeholder="john&#64;example.com" 
+                [class.invalid]="email.invalid && (email.dirty || contactForm.submitted)">
+              <div *ngIf="email.invalid && (email.dirty || contactForm.submitted)" class="error-msg">
+                <span *ngIf="email.errors?.['required']">Email is required.</span>
+                <span *ngIf="email.errors?.['pattern']">Please enter a valid email.</span>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input 
+                type="tel" 
+                id="phone" 
+                name="phone" 
+                [(ngModel)]="formData.phone" 
+                placeholder="(555) 000-0000">
+            </div>
+          </div>
+
+          <!-- Service Needed -->
+          <div class="form-group">
+            <label for="serviceNeeded">Service Needed <span class="required">*</span></label>
+            <div class="select-wrapper">
+              <select 
+                id="serviceNeeded" 
+                name="serviceNeeded" 
+                [(ngModel)]="formData.serviceNeeded" 
+                #serviceNeeded="ngModel" 
+                required
+                [class.invalid]="serviceNeeded.invalid && (serviceNeeded.dirty || contactForm.submitted)">
+                <option value="" disabled selected>Select a Service</option>
+                <option value="Provider Credentialing & Enrollment">Provider Credentialing & Enrollment</option>
+                <option value="Medical Billing Services">Medical Billing Services</option>
+                <option value="Prior Authorization Services">Prior Authorization Services</option>
+                <option value="Patient Collection Services">Patient Collection Services</option>
+                <option value="Multiple / General RCM Support">Multiple / General RCM Support</option>
+              </select>
+            </div>
+            <div *ngIf="serviceNeeded.invalid && (serviceNeeded.dirty || contactForm.submitted)" class="error-msg">
+              Please select a service option.
+            </div>
+          </div>
+
+          <!-- Message -->
+          <div class="form-group">
+            <label for="message">Message <span class="required">*</span></label>
+            <textarea 
+              id="message" 
+              name="message" 
+              rows="5" 
+              [(ngModel)]="formData.message" 
+              #message="ngModel" 
+              required 
+              placeholder="Tell us about your practice and specific challenges..."
+              [class.invalid]="message.invalid && (message.dirty || contactForm.submitted)"></textarea>
+            <div *ngIf="message.invalid && (message.dirty || contactForm.submitted)" class="error-msg">
+              Message is required.
+            </div>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="btn btn-primary btn-full btn-lg" [disabled]="isLoading">
+            <span *ngIf="!isLoading">
+              <i class="fa-solid fa-calendar-check"></i> Request Consultation
+            </span>
+            <span *ngIf="isLoading">
+              <i class="fa-solid fa-circle-notch fa-spin"></i> Submitting...
+            </span>
+          </button>
+        </form>
+      </div>
+    </div>
+
+  </div>
+</section>

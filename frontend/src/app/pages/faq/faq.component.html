@@ -1,0 +1,70 @@
+<!-- Page Header -->
+<section class="page-header-section">
+  <div class="container header-container">
+    <span class="section-subtitle light-subtitle">Support Hub</span>
+    <h1>Frequently Asked Questions</h1>
+    <p>Find answers to common questions about healthcare credentialing timelines, billing setup, and RCM.</p>
+  </div>
+</section>
+
+<!-- Accordion Section -->
+<section class="section">
+  <div class="container faq-container">
+    
+    <div class="accordion-list">
+      <div 
+        *ngFor="let faq of faqs; let i = index" 
+        class="accordion-item" 
+        [class.open]="faq.isOpen">
+        
+        <!-- Question Trigger -->
+        <button class="accordion-trigger" (click)="toggleFaq(i)">
+          <span>{{ faq.question }}</span>
+          <span class="accordion-icon">
+            <i class="fa-solid" [ngClass]="faq.isOpen ? 'fa-minus' : 'fa-plus'"></i>
+          </span>
+        </button>
+
+        <!-- Answer Panel -->
+        <div class="accordion-panel" [style.max-height]="faq.isOpen ? '300px' : '0'">
+          <div class="panel-content">
+            <p>{{ faq.answer }}</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Support Options Section -->
+<section class="section section-bg">
+  <div class="container grid grid-3 support-options-grid">
+    
+    <!-- Option 1 -->
+    <div class="support-card text-center">
+      <i class="fa-solid fa-phone-volume opt-icon"></i>
+      <h3>Call Us Directly</h3>
+      <p>Speak to a credentialing or billing specialist for immediate help.</p>
+      <a href="tel:+18005550199" class="support-action">+1 (800) 555-0199</a>
+    </div>
+
+    <!-- Option 2 -->
+    <div class="support-card text-center">
+      <i class="fa-solid fa-envelope-open-text opt-icon"></i>
+      <h3>Send an Email</h3>
+      <p>Email our admin department and we will reply within 1 business day.</p>
+      <a href="mailto:info@primecreds.com" class="support-action">info&#64;primecreds.com</a>
+    </div>
+
+    <!-- Option 3 -->
+    <div class="support-card text-center">
+      <i class="fa-solid fa-calendar-check opt-icon"></i>
+      <h3>Get a Quote</h3>
+      <p>Request a customized administrative audit and quote online.</p>
+      <a routerLink="/contact" class="btn btn-secondary">Request consultation</a>
+    </div>
+
+  </div>
+</section>

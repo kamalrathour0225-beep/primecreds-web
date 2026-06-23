@@ -1,0 +1,122 @@
+<!-- Page Header -->
+<section class="page-header-section">
+  <div class="container header-container">
+    <span class="section-subtitle light-subtitle">Our Services</span>
+    <h1>Credentialing, Billing & Revenue Cycle Solutions That Deliver Results</h1>
+    <p>We handle the complex administrative burdens so you can focus on patient care and clinical excellence.</p>
+  </div>
+</section>
+
+<!-- Services Workspace Section -->
+<section class="section">
+  <div class="container">
+    
+    <!-- Tab Controls -->
+    <div class="services-tabs-container">
+      <div class="services-tabs">
+        <button 
+          *ngFor="let service of services" 
+          [class.active]="activeTab === service.id"
+          (click)="selectTab(service.id)"
+          class="tab-btn">
+          <i class="fa-solid" [ngClass]="service.icon"></i>
+          <span>{{ service.title }}</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Active Service Content -->
+    <div class="active-service-wrapper animate-fade-in" *ngIf="getActiveService() as service">
+      <div class="grid grid-2 active-service-grid">
+        
+        <!-- Left Column: Description & Includes -->
+        <div class="service-details-left">
+          <div class="service-meta">
+            <div class="service-icon-large">
+              <i class="fa-solid" [ngClass]="service.icon"></i>
+            </div>
+            <h2>{{ service.title }}</h2>
+          </div>
+          
+          <p class="service-lead-desc">{{ service.description }}</p>
+
+          <div class="service-includes-box">
+            <h3>Services Include:</h3>
+            <ul class="includes-list">
+              <li *ngFor="let item of service.items">
+                <i class="fa-solid fa-circle-arrow-right"></i>
+                <span>{{ item }}</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Right Column: Benefits & Action -->
+        <div class="service-details-right">
+          <div class="benefits-sidebar">
+            <h3>Key Benefits</h3>
+            <ul class="benefits-list">
+              <li *ngFor="let benefit of service.benefits">
+                <i class="fa-solid fa-square-check text-success"></i>
+                <span>{{ benefit }}</span>
+              </li>
+            </ul>
+
+            <div class="sidebar-cta-box">
+              <h4>Need help with this?</h4>
+              <p>Contact a PrimeCreds specialist to discuss your practice's specific needs.</p>
+              <a [routerLink]="['/contact']" [queryParams]="{ service: service.title }" class="btn btn-secondary btn-full">
+                <i class="fa-solid fa-calendar-check"></i> Request This Service
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Extra Trust Section -->
+<section class="section section-bg">
+  <div class="container RCM-integration">
+    <div class="section-header">
+      <h2>Integrated RCM & Administrative Flow</h2>
+      <p>How our services work together to accelerate your practice revenue and reduce denial rates.</p>
+    </div>
+
+    <div class="grid grid-3 integration-steps">
+      <div class="integration-card">
+        <div class="card-num">A</div>
+        <h3>Provider Readiness</h3>
+        <p>We set up CAQH profiles, update NPI numbers, and handle payers' credentialing packages. Your providers are ready to bill in record time.</p>
+      </div>
+
+      <div class="integration-card">
+        <div class="card-num">B</div>
+        <h3>Claim Integrity</h3>
+        <p>Before service, we check prior authorizations. After service, we verify patient demographics, apply clean codes, and submit claims correctly.</p>
+      </div>
+
+      <div class="integration-card">
+        <div class="card-num">C</div>
+        <h3>Revenue Capture</h3>
+        <p>Payments are posted promptly and patient statements are sent. We manage outstanding patient balances with soft collections and handle payer appeals if claims are denied.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HIPAA Statement Banner -->
+<section class="hipaa-banner">
+  <div class="container hipaa-flex">
+    <div class="hipaa-icon">
+      <i class="fa-solid fa-user-shield"></i>
+    </div>
+    <div class="hipaa-text">
+      <h3>Strict HIPAA Compliance & Information Security</h3>
+      <p>We utilize encrypted servers, secure transmission networks, and rigid access control systems. Patient health details (PHI) are managed with absolute compliance and security.</p>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,33 @@
+<header class="header">
+  <div class="container nav-container">
+    <!-- Brand Logo -->
+    <a routerLink="/" class="logo" (click)="closeMenu()">
+      <div class="logo-icon">
+        <i class="fa-solid fa-heart-pulse"></i>
+      </div>
+      <span class="logo-text">Prime<span>Creds</span></span>
+    </a>
+
+    <!-- Mobile Menu Toggle Button -->
+    <button class="menu-toggle" (click)="toggleMenu()" aria-label="Toggle navigation">
+      <i class="fa-solid" [ngClass]="isMenuOpen ? 'fa-xmark' : 'fa-bars'"></i>
+    </button>
+
+    <!-- Navigation Menu Links -->
+    <nav class="nav-menu" [ngClass]="{ 'active': isMenuOpen }">
+      <ul class="nav-list">
+        <li><a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" (click)="closeMenu()">Home</a></li>
+        <li><a routerLink="/services" routerLinkActive="active" (click)="closeMenu()">Services</a></li>
+        <li><a routerLink="/about-us" routerLinkActive="active" (click)="closeMenu()">About Us</a></li>
+        <li><a routerLink="/industries-served" routerLinkActive="active" (click)="closeMenu()">Industries</a></li>
+        <li><a routerLink="/faq" routerLinkActive="active" (click)="closeMenu()">FAQ</a></li>
+        <li><a routerLink="/contact" routerLinkActive="active" (click)="closeMenu()">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a routerLink="/contact" class="btn btn-secondary" (click)="closeMenu()">
+          <i class="fa-solid fa-calendar-check"></i> Free Assessment
+        </a>
+      </div>
+    </nav>
+  </div>
+</header>

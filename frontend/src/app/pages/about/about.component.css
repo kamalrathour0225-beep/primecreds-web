@@ -1,0 +1,196 @@
+.align-center {
+  align-items: center;
+}
+
+.about-story-text h2 {
+  font-size: 2.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.about-story-text p {
+  margin-bottom: 1.25rem;
+  font-size: 1rem;
+}
+
+.about-quote {
+  font-family: var(--font-headings);
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--primary);
+  border-left: 4px solid var(--secondary);
+  padding-left: 1.25rem;
+  margin: 2rem 0;
+  font-style: italic;
+}
+
+/* About Story Badges Visuals */
+.about-story-visual {
+  display: flex;
+  justify-content: center;
+}
+
+.story-card-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  width: 100%;
+  max-width: 400px;
+}
+
+.badge-card {
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  transition: var(--transition);
+}
+
+.badge-card:hover {
+  transform: translateX(8px);
+  border-color: rgba(0, 168, 204, 0.3);
+  box-shadow: var(--shadow-md);
+}
+
+.badge-card i {
+  font-size: 1.5rem;
+  color: var(--secondary);
+  margin-bottom: 0.5rem;
+}
+
+.badge-card h4 {
+  font-size: 1.1rem;
+  color: var(--dark);
+}
+
+.badge-card p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* Value Cards Styling */
+.values-grid {
+  margin-top: 1rem;
+}
+
+.value-card {
+  background-color: var(--white);
+  padding: 3rem 2rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(10, 79, 143, 0.2);
+}
+
+.value-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: rgba(10, 79, 143, 0.05);
+  color: var(--primary);
+  font-size: 2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  transition: var(--transition);
+}
+
+.value-card:hover .value-icon {
+  background-color: var(--primary);
+  color: var(--white);
+}
+
+.value-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.value-card p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* HIPAA Formal Compliance Box */
+.HIPAA-compliance-box {
+  background-color: var(--light);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 4rem !important;
+  box-shadow: var(--shadow-lg);
+}
+
+.compliance-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.compliance-header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.shield-large {
+  font-size: 3rem;
+  color: var(--accent);
+}
+
+.compliance-header h2 {
+  font-size: 2rem;
+  color: var(--dark);
+}
+
+.compliance-header p {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+}
+
+.compliance-details-grid {
+  gap: 2.5rem;
+}
+
+.comp-detail h4 {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.15rem;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+.comp-detail h4 i {
+  color: var(--secondary);
+}
+
+.comp-detail p {
+  font-size: 0.925rem;
+  color: var(--text-main);
+  line-height: 1.5;
+}
+
+@media (max-width: 992px) {
+  .HIPAA-compliance-box {
+    padding: 2.5rem !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .compliance-header {
+    flex-direction: column;
+    text-align: center;
+  }
+}

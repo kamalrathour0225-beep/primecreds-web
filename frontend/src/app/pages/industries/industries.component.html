@@ -1,0 +1,102 @@
+<!-- Page Header -->
+<section class="page-header-section">
+  <div class="container header-container">
+    <span class="section-subtitle light-subtitle">Who We Serve</span>
+    <h1>Reliable Healthcare Credentialing & RCM Services Across the USA</h1>
+    <p>Supporting diverse clinical models with specialized payer guidelines in all 50 states.</p>
+  </div>
+</section>
+
+<!-- Industries Grid Section -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2>Industries We Serve</h2>
+      <p>We tailor our credentialing, billing, and prior authorization services to the unique rules of your specialty.</p>
+    </div>
+
+    <div class="grid grid-4 industries-grid">
+      <div class="industry-card" *ngFor="let industry of industries">
+        <div class="ind-icon">
+          <i class="fa-solid" [ngClass]="industry.icon"></i>
+        </div>
+        <h3>{{ industry.name }}</h3>
+        <p>{{ industry.desc }}</p>
+        <ul class="ind-details-list">
+          <li *ngFor="let detail of industry.details">
+            <i class="fa-solid fa-check text-success"></i>
+            <span>{{ detail }}</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Payer Coverage Section -->
+<section class="section section-bg">
+  <div class="container payer-coverage-wrapper">
+    <div class="section-header">
+      <h2>Nationwide Payer Coverage</h2>
+      <p>We enroll providers and bill claims with all major government and commercial health insurance carriers.</p>
+    </div>
+
+    <div class="payer-grid">
+      <div class="payer-logo-card">
+        <i class="fa-solid fa-hospital-user logo-icon-payer"></i>
+        <strong>Medicare</strong>
+        <span>Parts A & B</span>
+      </div>
+      <div class="payer-logo-card">
+        <i class="fa-solid fa-hand-holding-heart logo-icon-payer"></i>
+        <strong>Medicaid</strong>
+        <span>All State Programs</span>
+      </div>
+      <div class="payer-logo-card">
+        <i class="fa-solid fa-shield-halved logo-icon-payer"></i>
+        <strong>Blue Cross Blue Shield</strong>
+        <span>All State Chapters</span>
+      </div>
+      <div class="payer-logo-card">
+        <i class="fa-solid fa-heart-circle-check logo-icon-payer"></i>
+        <strong>Aetna</strong>
+        <span>Commercial & Medicare</span>
+      </div>
+      <div class="payer-logo-card">
+        <i class="fa-solid fa-notes-medical logo-icon-payer"></i>
+        <strong>Cigna</strong>
+        <span>National Networks</span>
+      </div>
+      <div class="payer-logo-card">
+        <i class="fa-solid fa-square-plus logo-icon-payer"></i>
+        <strong>UnitedHealthcare</strong>
+        <span>UHC Commercial & Optum</span>
+      </div>
+      <div class="payer-logo-card">
+        <i class="fa-solid fa-user-shield logo-icon-payer"></i>
+        <strong>Humana</strong>
+        <span>TriCare & Commercial</span>
+      </div>
+      <div class="payer-logo-card">
+        <i class="fa-solid fa-hospital logo-icon-payer"></i>
+        <strong>Tricare</strong>
+        <span>Military Health Systems</span>
+      </div>
+    </div>
+
+    <div class="payer-note text-center">
+      <p><i class="fa-solid fa-info-circle text-primary"></i> Don't see a specific regional commercial carrier or HMO list? We handle enrollments and credentialing setups for hundreds of local, state-specific health plans as well.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="section cta-section-short">
+  <div class="container text-center">
+    <h2>Ready to Enroll Your Providers & Optimize Billing?</h2>
+    <p>Let our specialists take care of the paperwork, guidelines, and follow-ups.</p>
+    <a routerLink="/contact" class="btn btn-secondary btn-lg">
+      <i class="fa-solid fa-calendar-check"></i> Request a Free Assessment
+    </a>
+  </div>
+</section>

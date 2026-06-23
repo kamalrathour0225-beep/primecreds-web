@@ -1,0 +1,166 @@
+.industries-grid {
+  margin-top: 1rem;
+}
+
+.industry-card {
+  background-color: var(--white);
+  padding: 2rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.industry-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(0, 168, 204, 0.25);
+}
+
+.ind-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+  background-color: rgba(10, 79, 143, 0.05);
+  color: var(--primary);
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+  transition: var(--transition);
+}
+
+.industry-card:hover .ind-icon {
+  background-color: var(--secondary);
+  color: var(--white);
+}
+
+.industry-card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.75rem;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+
+.industry-card p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin-bottom: 1.25rem;
+  flex-grow: 1;
+}
+
+.ind-details-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  border-top: 1px solid var(--border);
+  padding-top: 1rem;
+  width: 100%;
+}
+
+.ind-details-list li {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--dark);
+}
+
+.ind-details-list li i {
+  font-size: 0.85rem;
+  color: var(--accent);
+}
+
+/* Payer Coverage Section */
+.payer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.payer-logo-card {
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  padding: 1.75rem 1.25rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  transition: var(--transition);
+}
+
+.payer-logo-card:hover {
+  transform: scale(1.03);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(10, 79, 143, 0.15);
+}
+
+.logo-icon-payer {
+  font-size: 2.25rem;
+  color: var(--primary);
+  margin-bottom: 0.25rem;
+}
+
+.payer-logo-card strong {
+  font-size: 0.95rem;
+  color: var(--dark);
+  font-family: var(--font-headings);
+}
+
+.payer-logo-card span {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.payer-note {
+  max-width: 650px;
+  margin: 0 auto;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.payer-note i {
+  margin-right: 0.25rem;
+}
+
+/* Short CTA Section */
+.cta-section-short {
+  background: linear-gradient(135deg, var(--primary) 0%, #06315a 100%);
+  color: var(--white);
+  padding: 4.5rem 0;
+}
+
+.cta-section-short h2 {
+  color: var(--white);
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.cta-section-short p {
+  color: #93c5fd;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 992px) {
+  .payer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .payer-grid {
+    grid-template-columns: 1fr;
+  }
+}
